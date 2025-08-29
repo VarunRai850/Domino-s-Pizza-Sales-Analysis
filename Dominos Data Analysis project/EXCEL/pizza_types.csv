@@ -1,0 +1,10 @@
+pizza_name,name,category,ingredients
+bbq_ckn,The Barbecue Chicken pizza,Chicken,"BarbecuedChicken,RedPeppers,GreenPeppers,Tomatoes,RedOnions,BarbecueSauce"
+classic_ckn,The Classic Chicken pizza,Chicken,"Chicken,MozzarellaCheese,RedOnions,Tomatoes,Garlic"
+corn,The Corn Delight pizza,Veggie,"SweetCorn,RedPeppers,JalapenoPeppers,MozzarellaCheese"
+farmhouse,The Farmhouse Pizza,Veggie,"Onions,Tomatoes,Capsicum,SweetCorn"
+nonveg_load,The Non-Veg Loaded pizza,Supreme,"Chicken,Pepperoni,Bacon,RedOnions,JalapenoPeppers,MozzarellaCheese"
+onion,The Onion Pizza,Veggie,"Onions,Garlic,MozzarellaCheese"
+paneer,The Paneer Pizza,Veggie,"RedPeppers,Onions,GreenChillies,MozzarellaCheese"
+red_paprika,The Red Paprika pizza,Veggie,"RedPaprika,Tomatoes,JalapenoPeppers,MozzarellaCheese"
+vegloaded,The Veggie Loaded pizza,Veggie,"Mushrooms,Spinach,Corn,RedPeppers,Zucchini,Onions,Garlic"
